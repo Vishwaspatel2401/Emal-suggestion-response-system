@@ -1,0 +1,11 @@
+{
+  "n_rated": 15,
+  "llm_judge_vs_human": {
+    "spearman_r": 0.445,
+    "p_value": 0.0969
+  },
+  "tfidf_vs_human": {
+    "spearman_r": 0.611,
+    "p_value": 0.0155
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rag_fewshot": {
+    "n": 27,
+    "mean_judge_score_pct": 84.26,
+    "median_judge_score_pct": 84.0,
+    "stdev_judge_score_pct": 12.94,
+    "mean_tfidf_similarity": 0.3982,
+    "mean_judge_score_pct_by_category": {
+      "customer_support": 72.5,
+      "escalation_complaint": 90.0,
+      "general_inquiry": 70.0,
+      "internal_hr": 72.0,
+      "project_status": 78.5,
+      "real_enron": 92.36,
+      "sales_followup": 78.0,
+      "vendor_invoice": 84.0
+    }
+  },
+  "zero_shot": {
+    "n": 27,
+    "mean_judge_score_pct": 82.59,
+    "median_judge_score_pct": 85.0,
+    "stdev_judge_score_pct": 14.66,
+    "mean_tfidf_similarity": 0.3851,
+    "mean_judge_score_pct_by_category": {
+      "customer_support": 77.0,
+      "escalation_complaint": 75.0,
+      "general_inquiry": 74.0,
+      "internal_hr": 73.25,
+      "project_status": 82.0,
+      "real_enron": 89.07,
+      "sales_followup": 80.0,
+      "vendor_invoice": 69.0
+    }
+  },
+  "_meta": {
+    "elapsed_sec": 767.0
+  }
+}
